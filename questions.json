@@ -1,68 +1,308 @@
 {
   "it": [
-    {"q":"Quale pasta ha la forma di piccole farfalle?","a":["Penne","Fusilli","Farfalle","Rigatoni"],"c":2},
-    {"q":"Cosa significa la parola italiana Grazie?","a":["Hej","Tack","Förlåt","God morgon"],"c":1},
-    {"q":"Quale di questi marchi automobilistici NON è italiano?","a":["Ferrari","Lamborghini","Porsche","Maserati"],"c":2},
-    {"q":"Quale bevanda italiana contiene espresso e latte montato?","a":["Limoncello","Grappa","Prosecco","Cappuccino"],"c":3},
-    {"q":"Quale mare separa l'Italia dalla Croazia?","a":["Mar Adriatico","Mar Tirreno","Mar Ionio","Mar Baltico"],"c":0},
-    {"q":"Quale frutta secca viene utilizzata nella Nutella?","a":["Mandorle","Nocciole","Pistacchi","Noci"],"c":1},
-    {"q":"Quale cantante italiano ha cantato Più bella cosa?","a":["Eros Ramazzotti","Andrea Bocelli","Zucchero","Al Bano"],"c":0},
-    {"q":"Quale città italiana è particolarmente famosa per la moda?","a":["Pisa","Bari","Milano","Palermo"],"c":2},
-    {"q":"In quale regione italiana si trovano le Cinque Terre?","a":["Toscana","Liguria","Sicilia","Veneto"],"c":1},
-    {"q":"Quale di questi vini italiani è un vino bianco?","a":["Barolo","Brunello di Montalcino","Fiano","Chianti"],"c":2},
-    {"q":"Quale ingrediente NON è presente nell'insalata caprese tradizionale?","a":["Pomodoro","Mozzarella","Basilico","Cipolla"],"c":3},
-    {"q":"Di quale città italiana è la squadra di calcio Inter?","a":["Roma","Milano","Torino","Napoli"],"c":1},
-    {"q":"Con quale cantante internazionale Andrea Bocelli ha cantato Time to Say Goodbye?","a":["Céline Dion","Madonna","Sarah Brightman","Whitney Houston"],"c":2},
-    {"q":"Quale città italiana è famosa per la mortadella?","a":["Bologna","Venezia","Napoli","Firenze"],"c":0},
-    {"q":"Quale di questi vini italiani viene prodotto in Piemonte?","a":["Brunello di Montalcino","Barolo","Chianti","Fiano di Avellino"],"c":1},
-    {"q":"Quale di questi Paesi confina con l'Italia?","a":["Spagna","Germania","Svizzera","Portogallo"],"c":2},
-    {"q":"In quale squadra italiana ha giocato lo storico trio svedese Gre-No-Li?","a":["Juventus","Milan","Inter","Roma"],"c":1},
-    {"q":"Quale città italiana ha ospitato le Olimpiadi invernali del 2006?","a":["Milano","Bolzano","Torino","Verona"],"c":2},
-    {"q":"Quale famoso cocktail italiano contiene gin, Campari e vermouth rosso?","a":["Bellini","Americano","Hugo","Negroni"],"c":3},
-    {"q":"Quale cantante italiano ha vinto l'Eurovision nel 1990 con Insieme: 1992?","a":["Toto Cutugno","Eros Ramazzotti","Adriano Celentano","Umberto Tozzi"],"c":0}
+    {
+      "q": "Quale dolce italiano si mangia tradizionalmente a Natale?",
+      "a": ["Cheesecake", "Brownie", "Panettone", "Churros"],
+      "c": 2
+    },
+    {
+      "q": "Quale ingrediente principale si utilizza per preparare gli gnocchi di patate?",
+      "a": ["Patate", "Riso", "Mais", "Fagioli"],
+      "c": 0
+    },
+    {
+      "q": "Quale di questi marchi di moda è italiano?",
+      "a": ["H&M", "Gucci", "Zara", "Lacoste"],
+      "c": 1
+    },
+    {
+      "q": "Come si dice God jul in italiano?",
+      "a": ["Buon anno", "Buona Pasqua", "Buon compleanno", "Buon Natale"],
+      "c": 3
+    },
+    {
+      "q": "Qual è il principale vitigno utilizzato per produrre il Chianti Classico?",
+      "a": ["Nebbiolo", "Merlot", "Sangiovese", "Pinot Nero"],
+      "c": 2
+    },
+    {
+      "q": "Se potesse scegliere, cosa berrebbe Massimiliano Pepe di prima mattina?",
+      "a": ["Espresso", "Cappuccino", "Succo d'arancia", "Negroni"],
+      "c": 3
+    },
+    {
+      "q": "Quale gruppo italiano canta Sarà perché ti amo?",
+      "a": ["Matia Bazar", "Ricchi e Poveri", "Måneskin", "Pooh"],
+      "c": 1
+    },
+    {
+      "q": "Quale animale compare nel logo della Lamborghini?",
+      "a": ["Cavallo", "Leone", "Toro", "Aquila"],
+      "c": 2
+    },
+    {
+      "q": "In quale città italiana è nato il Pandoro?",
+      "a": ["Verona", "Roma", "Napoli", "Firenze"],
+      "c": 0
+    },
+    {
+      "q": "Quale personaggio della tradizione italiana porta dolci ai bambini il 6 gennaio?",
+      "a": ["Pinocchio", "La Befana", "Arlecchino", "Pulcinella"],
+      "c": 1
+    },
+    {
+      "q": "Quale di questi ingredienti è tipico della pizza Quattro Formaggi?",
+      "a": ["Ananas", "Tonno", "Salame", "Gorgonzola"],
+      "c": 3
+    },
+    {
+      "q": "Quale cantante italiano canta Gloria?",
+      "a": ["Umberto Tozzi", "Andrea Bocelli", "Zucchero", "Eros Ramazzotti"],
+      "c": 0
+    },
+    {
+      "q": "Per quanti mesi come minimo il Brunello di Montalcino deve affinare in botti di rovere?",
+      "a": ["6 mesi", "12 mesi", "18 mesi", "24 mesi"],
+      "c": 3
+    },
+    {
+      "q": "Quale cantante italiana canta Maledetta primavera?",
+      "a": ["Mina", "Loretta Goggi", "Raffaella Carrà", "Laura Pausini"],
+      "c": 1
+    },
+    {
+      "q": "Come si chiamava la donna amata e celebrata da Dante Alighieri nelle sue opere?",
+      "a": ["Laura", "Giulietta", "Francesca", "Beatrice"],
+      "c": 3
+    },
+    {
+      "q": "Quale di questi marchi italiani è famoso per il caffè?",
+      "a": ["Lavazza", "Barilla", "Pirelli", "Benetton"],
+      "c": 0
+    },
+    {
+      "q": "Quale cantante italiana canta A far l'amore comincia tu?",
+      "a": ["Mina", "Patty Pravo", "Raffaella Carrà", "Gianna Nannini"],
+      "c": 2
+    },
+    {
+      "q": "Quale metodo viene utilizzato principalmente per produrre il Prosecco spumante?",
+      "a": ["Metodo Classico", "Metodo Martinotti-Charmat", "Metodo Solera", "Metodo dell'appassimento"],
+      "c": 1
+    },
+    {
+      "q": "Quale cantante italiano canta Azzurro, pubblicata nel 1968?",
+      "a": ["Toto Cutugno", "Gianni Morandi", "Al Bano", "Adriano Celentano"],
+      "c": 3
+    },
+    {
+      "q": "Cosa mangiano tradizionalmente gli italiani a Capodanno come simbolo di ricchezza e fortuna?",
+      "a": ["Lenticchie", "Olive", "Castagne", "Pistacchi"],
+      "c": 0
+    }
   ],
   "sv": [
-    {"q":"Vilken pasta är formad som små fjärilar?","a":["Penne","Fusilli","Farfalle","Rigatoni"],"c":2},
-    {"q":"Vad betyder det italienska ordet Grazie?","a":["Hej","Tack","Förlåt","God morgon"],"c":1},
-    {"q":"Vilket av dessa bilmärken är INTE italienskt?","a":["Ferrari","Lamborghini","Porsche","Maserati"],"c":2},
-    {"q":"Vilken italiensk dryck innehåller espresso och skummad mjölk?","a":["Limoncello","Grappa","Prosecco","Cappuccino"],"c":3},
-    {"q":"Vilket hav skiljer Italien från Kroatien?","a":["Adriatiska havet","Tyrrenska havet","Joniska havet","Östersjön"],"c":0},
-    {"q":"Vilka nötter används i Nutella?","a":["Mandlar","Hasselnötter","Pistagenötter","Valnötter"],"c":1},
-    {"q":"Vilken italiensk sångare sjöng Più bella cosa?","a":["Eros Ramazzotti","Andrea Bocelli","Zucchero","Al Bano"],"c":0},
-    {"q":"Vilken italiensk stad är särskilt känd för mode?","a":["Pisa","Bari","Milano","Palermo"],"c":2},
-    {"q":"I vilken italiensk region ligger Cinque Terre?","a":["Toscana","Ligurien","Sicilien","Veneto"],"c":1},
-    {"q":"Vilket av dessa italienska viner är ett vitt vin?","a":["Barolo","Brunello di Montalcino","Fiano","Chianti"],"c":2},
-    {"q":"Vilken ingrediens ingår INTE i en traditionell capresesallad?","a":["Tomat","Mozzarella","Basilika","Lök"],"c":3},
-    {"q":"Vilken italiensk stad kommer fotbollslaget Inter från?","a":["Rom","Milano","Turin","Neapel"],"c":1},
-    {"q":"Med vilken internationell sångerska sjöng Andrea Bocelli Time to Say Goodbye?","a":["Céline Dion","Madonna","Sarah Brightman","Whitney Houston"],"c":2},
-    {"q":"Vilken italiensk stad är känd för mortadella?","a":["Bologna","Venedig","Neapel","Florens"],"c":0},
-    {"q":"Vilket av dessa italienska viner produceras i Piemonte?","a":["Brunello di Montalcino","Barolo","Chianti","Fiano di Avellino"],"c":1},
-    {"q":"Vilket av dessa länder gränsar till Italien?","a":["Spanien","Tyskland","Schweiz","Portugal"],"c":2},
-    {"q":"I vilket italienskt lag spelade den legendariska svenska trion Gre-No-Li?","a":["Juventus","Milan","Inter","Roma"],"c":1},
-    {"q":"Vilken italiensk stad stod värd för vinter-OS 2006?","a":["Milano","Bolzano","Turin","Verona"],"c":2},
-    {"q":"Vilken berömd italiensk cocktail innehåller gin, Campari och röd vermouth?","a":["Bellini","Americano","Hugo","Negroni"],"c":3},
-    {"q":"Vilken italiensk sångare vann Eurovision 1990 med Insieme: 1992?","a":["Toto Cutugno","Eros Ramazzotti","Adriano Celentano","Umberto Tozzi"],"c":0}
+    {
+      "q": "Vilket italienskt bakverk äter man traditionellt till jul?",
+      "a": ["Cheesecake", "Brownie", "Panettone", "Churros"],
+      "c": 2
+    },
+    {
+      "q": "Vilken är huvudingrediensen i potatisgnocchi?",
+      "a": ["Potatis", "Ris", "Majs", "Bönor"],
+      "c": 0
+    },
+    {
+      "q": "Vilket av dessa modemärken är italienskt?",
+      "a": ["H&M", "Gucci", "Zara", "Lacoste"],
+      "c": 1
+    },
+    {
+      "q": "Hur säger man God jul på italienska?",
+      "a": ["Buon anno", "Buona Pasqua", "Buon compleanno", "Buon Natale"],
+      "c": 3
+    },
+    {
+      "q": "Vilken är den huvudsakliga druvsorten i Chianti Classico?",
+      "a": ["Nebbiolo", "Merlot", "Sangiovese", "Pinot Noir"],
+      "c": 2
+    },
+    {
+      "q": "Om Massimiliano Pepe fick välja, vad skulle han dricka tidigt på morgonen?",
+      "a": ["Espresso", "Cappuccino", "Apelsinjuice", "Negroni"],
+      "c": 3
+    },
+    {
+      "q": "Vilken italiensk grupp sjunger Sarà perché ti amo?",
+      "a": ["Matia Bazar", "Ricchi e Poveri", "Måneskin", "Pooh"],
+      "c": 1
+    },
+    {
+      "q": "Vilket djur finns i Lamborghinis logotyp?",
+      "a": ["Häst", "Lejon", "Tjur", "Örn"],
+      "c": 2
+    },
+    {
+      "q": "I vilken italiensk stad skapades pandoro?",
+      "a": ["Verona", "Rom", "Neapel", "Florens"],
+      "c": 0
+    },
+    {
+      "q": "Vilken figur i italiensk tradition ger barn godis den 6 januari?",
+      "a": ["Pinocchio", "La Befana", "Arlecchino", "Pulcinella"],
+      "c": 1
+    },
+    {
+      "q": "Vilken av dessa ingredienser är typisk för pizza Quattro Formaggi?",
+      "a": ["Ananas", "Tonfisk", "Salami", "Gorgonzola"],
+      "c": 3
+    },
+    {
+      "q": "Vilken italiensk sångare sjunger Gloria?",
+      "a": ["Umberto Tozzi", "Andrea Bocelli", "Zucchero", "Eros Ramazzotti"],
+      "c": 0
+    },
+    {
+      "q": "Hur många månader måste Brunello di Montalcino lagras på ekfat som minst?",
+      "a": ["6 månader", "12 månader", "18 månader", "24 månader"],
+      "c": 3
+    },
+    {
+      "q": "Vilken italiensk sångerska sjunger Maledetta primavera?",
+      "a": ["Mina", "Loretta Goggi", "Raffaella Carrà", "Laura Pausini"],
+      "c": 1
+    },
+    {
+      "q": "Vad hette kvinnan som Dante Alighieri älskade och hyllade i sina verk?",
+      "a": ["Laura", "Giulietta", "Francesca", "Beatrice"],
+      "c": 3
+    },
+    {
+      "q": "Vilket av dessa italienska märken är känt för kaffe?",
+      "a": ["Lavazza", "Barilla", "Pirelli", "Benetton"],
+      "c": 0
+    },
+    {
+      "q": "Vilken italiensk sångerska sjunger A far l'amore comincia tu?",
+      "a": ["Mina", "Patty Pravo", "Raffaella Carrà", "Gianna Nannini"],
+      "c": 2
+    },
+    {
+      "q": "Vilken metod används främst för att framställa mousserande Prosecco?",
+      "a": ["Traditionella metoden", "Martinotti-Charmat-metoden", "Solera-metoden", "Appassimento-metoden"],
+      "c": 1
+    },
+    {
+      "q": "Vilken italiensk sångare sjunger Azzurro, som gavs ut 1968?",
+      "a": ["Toto Cutugno", "Gianni Morandi", "Al Bano", "Adriano Celentano"],
+      "c": 3
+    },
+    {
+      "q": "Vad äter italienare traditionellt vid nyår som symbol för rikedom och tur?",
+      "a": ["Linser", "Oliver", "Kastanjer", "Pistagenötter"],
+      "c": 0
+    }
   ],
   "en": [
-    {"q":"Which pasta is shaped like little butterflies?","a":["Penne","Fusilli","Farfalle","Rigatoni"],"c":2},
-    {"q":"What does the Italian word Grazie mean?","a":["Hello","Thank you","Sorry","Good morning"],"c":1},
-    {"q":"Which of these car brands is NOT Italian?","a":["Ferrari","Lamborghini","Porsche","Maserati"],"c":2},
-    {"q":"Which Italian drink contains espresso and frothed milk?","a":["Limoncello","Grappa","Prosecco","Cappuccino"],"c":3},
-    {"q":"Which sea separates Italy from Croatia?","a":["Adriatic Sea","Tyrrhenian Sea","Ionian Sea","Baltic Sea"],"c":0},
-    {"q":"Which nuts are used in Nutella?","a":["Almonds","Hazelnuts","Pistachios","Walnuts"],"c":1},
-    {"q":"Which Italian singer sang Più bella cosa?","a":["Eros Ramazzotti","Andrea Bocelli","Zucchero","Al Bano"],"c":0},
-    {"q":"Which Italian city is particularly famous for fashion?","a":["Pisa","Bari","Milan","Palermo"],"c":2},
-    {"q":"In which Italian region is Cinque Terre located?","a":["Tuscany","Liguria","Sicily","Veneto"],"c":1},
-    {"q":"Which of these Italian wines is a white wine?","a":["Barolo","Brunello di Montalcino","Fiano","Chianti"],"c":2},
-    {"q":"Which ingredient is NOT in a traditional Caprese salad?","a":["Tomato","Mozzarella","Basil","Onion"],"c":3},
-    {"q":"Which Italian city is the football club Inter from?","a":["Rome","Milan","Turin","Naples"],"c":1},
-    {"q":"Which international singer performed Time to Say Goodbye with Andrea Bocelli?","a":["Céline Dion","Madonna","Sarah Brightman","Whitney Houston"],"c":2},
-    {"q":"Which Italian city is famous for mortadella?","a":["Bologna","Venice","Naples","Florence"],"c":0},
-    {"q":"Which of these Italian wines is produced in Piedmont?","a":["Brunello di Montalcino","Barolo","Chianti","Fiano di Avellino"],"c":1},
-    {"q":"Which of these countries borders Italy?","a":["Spain","Germany","Switzerland","Portugal"],"c":2},
-    {"q":"Which Italian team did the legendary Swedish trio Gre-No-Li play for?","a":["Juventus","Milan","Inter","Roma"],"c":1},
-    {"q":"Which Italian city hosted the 2006 Winter Olympics?","a":["Milan","Bolzano","Turin","Verona"],"c":2},
-    {"q":"Which famous Italian cocktail contains gin, Campari and red vermouth?","a":["Bellini","Americano","Hugo","Negroni"],"c":3},
-    {"q":"Which Italian singer won Eurovision in 1990 with Insieme: 1992?","a":["Toto Cutugno","Eros Ramazzotti","Adriano Celentano","Umberto Tozzi"],"c":0}
+    {
+      "q": "Which Italian sweet is traditionally eaten at Christmas?",
+      "a": ["Cheesecake", "Brownie", "Panettone", "Churros"],
+      "c": 2
+    },
+    {
+      "q": "What is the main ingredient in potato gnocchi?",
+      "a": ["Potatoes", "Rice", "Corn", "Beans"],
+      "c": 0
+    },
+    {
+      "q": "Which of these fashion brands is Italian?",
+      "a": ["H&M", "Gucci", "Zara", "Lacoste"],
+      "c": 1
+    },
+    {
+      "q": "How do you say God jul in Italian?",
+      "a": ["Buon anno", "Buona Pasqua", "Buon compleanno", "Buon Natale"],
+      "c": 3
+    },
+    {
+      "q": "What is the main grape variety used to produce Chianti Classico?",
+      "a": ["Nebbiolo", "Merlot", "Sangiovese", "Pinot Noir"],
+      "c": 2
+    },
+    {
+      "q": "If Massimiliano Pepe could choose, what would he drink first thing in the morning?",
+      "a": ["Espresso", "Cappuccino", "Orange juice", "Negroni"],
+      "c": 3
+    },
+    {
+      "q": "Which Italian group sings Sarà perché ti amo?",
+      "a": ["Matia Bazar", "Ricchi e Poveri", "Måneskin", "Pooh"],
+      "c": 1
+    },
+    {
+      "q": "Which animal appears in the Lamborghini logo?",
+      "a": ["Horse", "Lion", "Bull", "Eagle"],
+      "c": 2
+    },
+    {
+      "q": "In which Italian city did Pandoro originate?",
+      "a": ["Verona", "Rome", "Naples", "Florence"],
+      "c": 0
+    },
+    {
+      "q": "Which figure in Italian tradition brings sweets to children on January 6?",
+      "a": ["Pinocchio", "La Befana", "Arlecchino", "Pulcinella"],
+      "c": 1
+    },
+    {
+      "q": "Which of these ingredients is typical of Quattro Formaggi pizza?",
+      "a": ["Pineapple", "Tuna", "Salami", "Gorgonzola"],
+      "c": 3
+    },
+    {
+      "q": "Which Italian singer sings Gloria?",
+      "a": ["Umberto Tozzi", "Andrea Bocelli", "Zucchero", "Eros Ramazzotti"],
+      "c": 0
+    },
+    {
+      "q": "For at least how many months must Brunello di Montalcino age in oak barrels?",
+      "a": ["6 months", "12 months", "18 months", "24 months"],
+      "c": 3
+    },
+    {
+      "q": "Which Italian singer sings Maledetta primavera?",
+      "a": ["Mina", "Loretta Goggi", "Raffaella Carrà", "Laura Pausini"],
+      "c": 1
+    },
+    {
+      "q": "What was the name of the woman loved and celebrated by Dante Alighieri in his works?",
+      "a": ["Laura", "Giulietta", "Francesca", "Beatrice"],
+      "c": 3
+    },
+    {
+      "q": "Which of these Italian brands is famous for coffee?",
+      "a": ["Lavazza", "Barilla", "Pirelli", "Benetton"],
+      "c": 0
+    },
+    {
+      "q": "Which Italian singer sings A far l'amore comincia tu?",
+      "a": ["Mina", "Patty Pravo", "Raffaella Carrà", "Gianna Nannini"],
+      "c": 2
+    },
+    {
+      "q": "Which method is mainly used to produce sparkling Prosecco?",
+      "a": ["Traditional method", "Martinotti-Charmat method", "Solera method", "Appassimento method"],
+      "c": 1
+    },
+    {
+      "q": "Which Italian singer sings Azzurro, released in 1968?",
+      "a": ["Toto Cutugno", "Gianni Morandi", "Al Bano", "Adriano Celentano"],
+      "c": 3
+    },
+    {
+      "q": "What do Italians traditionally eat at New Year as a symbol of wealth and good luck?",
+      "a": ["Lentils", "Olives", "Chestnuts", "Pistachios"],
+      "c": 0
+    }
   ]
 }
