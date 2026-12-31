@@ -66,9 +66,9 @@
       "c": 2
     },
     {
-      "q": "Quale squadra italiana ha vinto il Triplete nel 2010?",
-      "a": ["Inter", "Juventus", "Milan", "Roma"],
-      "c": 0
+      "q": "In quale anno il Milan vinse la sua prima Coppa dei Campioni?",
+      "a": ["1958", "1963", "1969", "1972"],
+      "c": 1
     },
     {
       "q": "Secondo un'antica tradizione napoletana di Capodanno, cosa si gettava dalla finestra per simboleggiare l'abbandono del passato?",
@@ -168,9 +168,9 @@
       "c": 2
     },
     {
-      "q": "Vilket italienskt fotbollslag vann trippeln 2010?",
-      "a": ["Inter", "Juventus", "Milan", "Roma"],
-      "c": 0
+      "q": "Vilket år vann AC Milan sin första Europacup för mästarlag, föregångaren till Champions League?",
+      "a": ["1958", "1963", "1969", "1972"],
+      "c": 1
     },
     {
       "q": "Vad kastade man enligt en gammal nyårstradition i Neapel ut genom fönstret för att symboliskt lämna det förflutna bakom sig?",
@@ -270,9 +270,9 @@
       "c": 2
     },
     {
-      "q": "Which Italian football club won the Treble in 2010?",
-      "a": ["Inter", "Juventus", "Milan", "Roma"],
-      "c": 0
+      "q": "In which year did AC Milan win their first European Cup, the predecessor of the Champions League?",
+      "a": ["1958", "1963", "1969", "1972"],
+      "c": 1
     },
     {
       "q": "According to an old Neapolitan New Year's tradition, what was thrown out of windows to symbolically leave the past behind?",
