@@ -1,308 +1,308 @@
 {
   "it": [
     {
-      "q": "Quale dolce italiano si mangia tradizionalmente a Natale?",
-      "a": ["Cheesecake", "Brownie", "Panettone", "Churros"],
+      "q": "Perché in Italia si mangiano le lenticchie a Capodanno?",
+      "a": ["Per trovare l'amore", "Per attirare denaro e prosperità", "Per diventare più giovani", "Per allontanare i suoceri"],
+      "c": 1
+    },
+    {
+      "q": "Quale cantante italiana ha reso famosa la canzone A far l'amore comincia tu?",
+      "a": ["Mina", "Laura Pausini", "Raffaella Carrà", "Gianna Nannini"],
       "c": 2
     },
     {
-      "q": "Quale ingrediente principale si utilizza per preparare gli gnocchi di patate?",
-      "a": ["Patate", "Riso", "Mais", "Fagioli"],
+      "q": "Completa lo scioglilingua: Trentatré trentini entrarono a Trento, tutti e trentatré...",
+      "a": ["Trottando", "Trincando", "Tremando", "Trombettando"],
       "c": 0
     },
     {
-      "q": "Quale di questi marchi di moda è italiano?",
-      "a": ["H&M", "Gucci", "Zara", "Lacoste"],
-      "c": 1
-    },
-    {
-      "q": "Come si dice God jul in italiano?",
-      "a": ["Buon anno", "Buona Pasqua", "Buon compleanno", "Buon Natale"],
+      "q": "In quale regione italiana si produce l'Amarone della Valpolicella?",
+      "a": ["Toscana", "Piemonte", "Sicilia", "Veneto"],
       "c": 3
     },
     {
-      "q": "Qual è il principale vitigno utilizzato per produrre il Chianti Classico?",
-      "a": ["Nebbiolo", "Merlot", "Sangiovese", "Pinot Nero"],
+      "q": "Completa la barzelletta: cosa dice un semaforo a un altro semaforo?",
+      "a": ["Non guardarmi, mi sto cambiando!", "Sei sempre rosso dalla vergogna!", "Ci vediamo al prossimo incrocio!", "Mi dai il verde per sposarti?"],
+      "c": 0
+    },
+    {
+      "q": "Quale gruppo italiano ha pubblicato Sarà perché ti amo nel 1981?",
+      "a": ["I Pooh", "I Ricchi e Poveri", "I Matia Bazar", "I Nomadi"],
+      "c": 1
+    },
+    {
+      "q": "Quale gioco tradizionale italiano si gioca durante le feste natalizie e a Capodanno utilizzando 90 numeri?",
+      "a": ["La briscola", "Il mercante in fiera", "Il sette e mezzo", "La tombola"],
+      "c": 3
+    },
+    {
+      "q": "Come continua il proverbio italiano Chi dorme...?",
+      "a": ["Non paga il conto", "Vive cent'anni", "Non piglia pesci", "Non trova moglie"],
       "c": 2
     },
     {
-      "q": "Se potesse scegliere, cosa berrebbe Massimiliano Pepe di prima mattina?",
-      "a": ["Espresso", "Cappuccino", "Succo d'arancia", "Negroni"],
-      "c": 3
+      "q": "Da quale vitigno si produce il Barolo?",
+      "a": ["Nebbiolo", "Sangiovese", "Primitivo", "Montepulciano"],
+      "c": 0
     },
     {
-      "q": "Quale gruppo italiano canta Sarà perché ti amo?",
-      "a": ["Matia Bazar", "Ricchi e Poveri", "Måneskin", "Pooh"],
+      "q": "Nella smorfia napoletana, cosa rappresenta il numero 90?",
+      "a": ["Il matrimonio", "La paura", "La fortuna", "La suocera"],
       "c": 1
     },
     {
-      "q": "Quale animale compare nel logo della Lamborghini?",
-      "a": ["Cavallo", "Leone", "Toro", "Aquila"],
+      "q": "In quale regione italiana si trova una fontana da cui sgorga vino anziché acqua, inaugurata nel 2016?",
+      "a": ["Lombardia", "Puglia", "Sardegna", "Abruzzo"],
+      "c": 3
+    },
+    {
+      "q": "Completa lo scioglilingua: Apelle, figlio di Apollo, fece una palla...",
+      "a": ["Di pelle di pollo", "Di lana di pecora", "Di piume di gallo", "Di pasta di grano"],
+      "c": 0
+    },
+    {
+      "q": "Quale attore interpreta il ragionier Ugo Fantozzi?",
+      "a": ["Roberto Benigni", "Carlo Verdone", "Paolo Villaggio", "Massimo Troisi"],
       "c": 2
     },
     {
-      "q": "In quale città italiana è nato il Pandoro?",
-      "a": ["Verona", "Roma", "Napoli", "Firenze"],
-      "c": 0
-    },
-    {
-      "q": "Quale personaggio della tradizione italiana porta dolci ai bambini il 6 gennaio?",
-      "a": ["Pinocchio", "La Befana", "Arlecchino", "Pulcinella"],
+      "q": "Quale vino italiano prende il nome da un vitigno chiamato anche Uva di Troia?",
+      "a": ["Nero d'Avola", "Nero di Troia", "Aglianico", "Negroamaro"],
       "c": 1
     },
     {
-      "q": "Quale di questi ingredienti è tipico della pizza Quattro Formaggi?",
-      "a": ["Ananas", "Tonno", "Salame", "Gorgonzola"],
+      "q": "Secondo il proverbio italiano, cosa succede quando la gatta ha troppa fretta?",
+      "a": ["Perde la coda", "Cade dal tetto", "Non prende il topo", "Fa i gattini ciechi"],
       "c": 3
     },
     {
-      "q": "Quale cantante italiano canta Gloria?",
-      "a": ["Umberto Tozzi", "Andrea Bocelli", "Zucchero", "Eros Ramazzotti"],
-      "c": 0
-    },
-    {
-      "q": "Per quanti mesi come minimo il Brunello di Montalcino deve affinare in botti di rovere?",
-      "a": ["6 mesi", "12 mesi", "18 mesi", "24 mesi"],
-      "c": 3
-    },
-    {
-      "q": "Quale cantante italiana canta Maledetta primavera?",
-      "a": ["Mina", "Loretta Goggi", "Raffaella Carrà", "Laura Pausini"],
+      "q": "In quale anno si è svolto il primo Festival di Sanremo?",
+      "a": ["1946", "1951", "1960", "1965"],
       "c": 1
     },
     {
-      "q": "Come si chiamava la donna amata e celebrata da Dante Alighieri nelle sue opere?",
-      "a": ["Laura", "Giulietta", "Francesca", "Beatrice"],
-      "c": 3
-    },
-    {
-      "q": "Quale di questi marchi italiani è famoso per il caffè?",
-      "a": ["Lavazza", "Barilla", "Pirelli", "Benetton"],
+      "q": "In quale località italiana si svolge la tradizionale Fiera del Bue Grasso di Carrù?",
+      "a": ["Carrù", "Parma", "Bologna", "Modena"],
       "c": 0
     },
     {
-      "q": "Quale cantante italiana canta A far l'amore comincia tu?",
-      "a": ["Mina", "Patty Pravo", "Raffaella Carrà", "Gianna Nannini"],
+      "q": "Con quale metodo si produce il Franciacorta?",
+      "a": ["Metodo Solera", "Metodo Charmat", "Metodo Classico", "Metodo Ripasso"],
       "c": 2
     },
     {
-      "q": "Quale metodo viene utilizzato principalmente per produrre il Prosecco spumante?",
-      "a": ["Metodo Classico", "Metodo Martinotti-Charmat", "Metodo Solera", "Metodo dell'appassimento"],
-      "c": 1
-    },
-    {
-      "q": "Quale cantante italiano canta Azzurro, pubblicata nel 1968?",
-      "a": ["Toto Cutugno", "Gianni Morandi", "Al Bano", "Adriano Celentano"],
+      "q": "Quale cantante italiano ha pubblicato nel 1972 Prisencolinensinainciusol, una canzone con parole inventate che imitano l'inglese?",
+      "a": ["Lucio Dalla", "Toto Cutugno", "Gianni Morandi", "Adriano Celentano"],
       "c": 3
     },
     {
-      "q": "Cosa mangiano tradizionalmente gli italiani a Capodanno come simbolo di ricchezza e fortuna?",
-      "a": ["Lenticchie", "Olive", "Castagne", "Pistacchi"],
-      "c": 0
+      "q": "Quanti chilometri percorre un italiano che cammina per un chilometro prima della mezzanotte del 31 dicembre e un chilometro dopo?",
+      "a": ["Uno, perché cambia l'anno", "Due", "Tre", "Dipende da quanto Prosecco ha bevuto"],
+      "c": 1
     }
   ],
   "sv": [
     {
-      "q": "Vilket italienskt bakverk äter man traditionellt till jul?",
-      "a": ["Cheesecake", "Brownie", "Panettone", "Churros"],
+      "q": "Varför äter man traditionellt linser vid nyår i Italien?",
+      "a": ["För att hitta kärleken", "För att locka till sig pengar och välstånd", "För att bli yngre", "För att hålla svärföräldrarna borta"],
+      "c": 1
+    },
+    {
+      "q": "Vilken italiensk sångerska gjorde låten A far l'amore comincia tu berömd?",
+      "a": ["Mina", "Laura Pausini", "Raffaella Carrà", "Gianna Nannini"],
       "c": 2
     },
     {
-      "q": "Vilken är huvudingrediensen i potatisgnocchi?",
-      "a": ["Potatis", "Ris", "Majs", "Bönor"],
+      "q": "Avsluta den italienska tungvrickaren: Trentatré trentini entrarono a Trento, tutti e trentatré...",
+      "a": ["Trottando (travande)", "Trincando (supande)", "Tremando (darrande)", "Trombettando (tutande)"],
       "c": 0
     },
     {
-      "q": "Vilket av dessa modemärken är italienskt?",
-      "a": ["H&M", "Gucci", "Zara", "Lacoste"],
-      "c": 1
-    },
-    {
-      "q": "Hur säger man God jul på italienska?",
-      "a": ["Buon anno", "Buona Pasqua", "Buon compleanno", "Buon Natale"],
+      "q": "I vilken italiensk region produceras Amarone della Valpolicella?",
+      "a": ["Toscana", "Piemonte", "Sicilien", "Veneto"],
       "c": 3
     },
     {
-      "q": "Vilken är den huvudsakliga druvsorten i Chianti Classico?",
-      "a": ["Nebbiolo", "Merlot", "Sangiovese", "Pinot Noir"],
+      "q": "Avsluta det italienska skämtet: Vad säger ett trafikljus till ett annat trafikljus?",
+      "a": ["Titta inte, jag håller på att byta om!", "Du är alltid röd av skam!", "Vi ses i nästa korsning!", "Ger du mig grönt ljus att gifta mig med dig?"],
+      "c": 0
+    },
+    {
+      "q": "Vilken italiensk musikgrupp gav ut Sarà perché ti amo år 1981?",
+      "a": ["Pooh", "Ricchi e Poveri", "Matia Bazar", "Nomadi"],
+      "c": 1
+    },
+    {
+      "q": "Vilket traditionellt italienskt spel spelas under jul- och nyårshelgerna med 90 nummer?",
+      "a": ["Briscola", "Mercante in fiera", "Sette e mezzo", "Tombola"],
+      "c": 3
+    },
+    {
+      "q": "Hur fortsätter det italienska ordspråket Chi dorme... (Den som sover...)?",
+      "a": ["Betalar inte notan", "Lever i hundra år", "Fångar inga fiskar", "Hittar ingen fru"],
       "c": 2
     },
     {
-      "q": "Om Massimiliano Pepe fick välja, vad skulle han dricka tidigt på morgonen?",
-      "a": ["Espresso", "Cappuccino", "Apelsinjuice", "Negroni"],
-      "c": 3
+      "q": "Vilken druvsort används för att producera Barolo?",
+      "a": ["Nebbiolo", "Sangiovese", "Primitivo", "Montepulciano"],
+      "c": 0
     },
     {
-      "q": "Vilken italiensk grupp sjunger Sarà perché ti amo?",
-      "a": ["Matia Bazar", "Ricchi e Poveri", "Måneskin", "Pooh"],
+      "q": "Vad symboliserar nummer 90 i den napolitanska traditionen La Smorfia?",
+      "a": ["Äktenskap", "Rädsla", "Tur", "Svärmor"],
       "c": 1
     },
     {
-      "q": "Vilket djur finns i Lamborghinis logotyp?",
-      "a": ["Häst", "Lejon", "Tjur", "Örn"],
+      "q": "I vilken italiensk region finns en fontän som invigdes 2016 och där det rinner vin i stället för vatten?",
+      "a": ["Lombardiet", "Apulien", "Sardinien", "Abruzzo"],
+      "c": 3
+    },
+    {
+      "q": "Avsluta den italienska tungvrickaren: Apelle, figlio di Apollo, fece una palla...",
+      "a": ["Di pelle di pollo (av kycklingskinn)", "Di lana di pecora (av fårull)", "Di piume di gallo (av tuppfjädrar)", "Di pasta di grano (av vetedeg)"],
+      "c": 0
+    },
+    {
+      "q": "Vilken italiensk skådespelare spelar den komiska figuren Ugo Fantozzi?",
+      "a": ["Roberto Benigni", "Carlo Verdone", "Paolo Villaggio", "Massimo Troisi"],
       "c": 2
     },
     {
-      "q": "I vilken italiensk stad skapades pandoro?",
-      "a": ["Verona", "Rom", "Neapel", "Florens"],
-      "c": 0
-    },
-    {
-      "q": "Vilken figur i italiensk tradition ger barn godis den 6 januari?",
-      "a": ["Pinocchio", "La Befana", "Arlecchino", "Pulcinella"],
+      "q": "Vilket italienskt vin har fått sitt namn från en druvsort som även kallas Uva di Troia?",
+      "a": ["Nero d'Avola", "Nero di Troia", "Aglianico", "Negroamaro"],
       "c": 1
     },
     {
-      "q": "Vilken av dessa ingredienser är typisk för pizza Quattro Formaggi?",
-      "a": ["Ananas", "Tonfisk", "Salami", "Gorgonzola"],
+      "q": "Vad händer enligt ett italienskt ordspråk när en katt har för bråttom?",
+      "a": ["Den tappar svansen", "Den ramlar från taket", "Den fångar ingen mus", "Den föder blinda kattungar"],
       "c": 3
     },
     {
-      "q": "Vilken italiensk sångare sjunger Gloria?",
-      "a": ["Umberto Tozzi", "Andrea Bocelli", "Zucchero", "Eros Ramazzotti"],
-      "c": 0
-    },
-    {
-      "q": "Hur många månader måste Brunello di Montalcino lagras på ekfat som minst?",
-      "a": ["6 månader", "12 månader", "18 månader", "24 månader"],
-      "c": 3
-    },
-    {
-      "q": "Vilken italiensk sångerska sjunger Maledetta primavera?",
-      "a": ["Mina", "Loretta Goggi", "Raffaella Carrà", "Laura Pausini"],
+      "q": "Vilket år hölls den första musikfestivalen i Sanremo?",
+      "a": ["1946", "1951", "1960", "1965"],
       "c": 1
     },
     {
-      "q": "Vad hette kvinnan som Dante Alighieri älskade och hyllade i sina verk?",
-      "a": ["Laura", "Giulietta", "Francesca", "Beatrice"],
-      "c": 3
-    },
-    {
-      "q": "Vilket av dessa italienska märken är känt för kaffe?",
-      "a": ["Lavazza", "Barilla", "Pirelli", "Benetton"],
+      "q": "På vilken italiensk ort hålls den traditionella oxmarknaden Fiera del Bue Grasso di Carrù?",
+      "a": ["Carrù", "Parma", "Bologna", "Modena"],
       "c": 0
     },
     {
-      "q": "Vilken italiensk sångerska sjunger A far l'amore comincia tu?",
-      "a": ["Mina", "Patty Pravo", "Raffaella Carrà", "Gianna Nannini"],
+      "q": "Vilken metod används för att producera Franciacorta?",
+      "a": ["Solera-metoden", "Charmat-metoden", "Traditionella metoden", "Ripasso-metoden"],
       "c": 2
     },
     {
-      "q": "Vilken metod används främst för att framställa mousserande Prosecco?",
-      "a": ["Traditionella metoden", "Martinotti-Charmat-metoden", "Solera-metoden", "Appassimento-metoden"],
-      "c": 1
-    },
-    {
-      "q": "Vilken italiensk sångare sjunger Azzurro, som gavs ut 1968?",
-      "a": ["Toto Cutugno", "Gianni Morandi", "Al Bano", "Adriano Celentano"],
+      "q": "Vilken italiensk sångare gav 1972 ut Prisencolinensinainciusol, en låt med påhittade ord som låter som engelska?",
+      "a": ["Lucio Dalla", "Toto Cutugno", "Gianni Morandi", "Adriano Celentano"],
       "c": 3
     },
     {
-      "q": "Vad äter italienare traditionellt vid nyår som symbol för rikedom och tur?",
-      "a": ["Linser", "Oliver", "Kastanjer", "Pistagenötter"],
-      "c": 0
+      "q": "En italienare går en kilometer före midnatt på nyårsafton och en kilometer efter. Hur många kilometer har personen gått?",
+      "a": ["En, eftersom året har ändrats", "Två", "Tre", "Det beror på hur mycket Prosecco personen har druckit"],
+      "c": 1
     }
   ],
   "en": [
     {
-      "q": "Which Italian sweet is traditionally eaten at Christmas?",
-      "a": ["Cheesecake", "Brownie", "Panettone", "Churros"],
+      "q": "Why do Italians traditionally eat lentils at New Year?",
+      "a": ["To find love", "To attract money and prosperity", "To become younger", "To keep their in-laws away"],
+      "c": 1
+    },
+    {
+      "q": "Which Italian singer made the song A far l'amore comincia tu famous?",
+      "a": ["Mina", "Laura Pausini", "Raffaella Carrà", "Gianna Nannini"],
       "c": 2
     },
     {
-      "q": "What is the main ingredient in potato gnocchi?",
-      "a": ["Potatoes", "Rice", "Corn", "Beans"],
+      "q": "Complete the Italian tongue twister: Trentatré trentini entrarono a Trento, tutti e trentatré...",
+      "a": ["Trottando (trotting)", "Trincando (drinking)", "Tremando (trembling)", "Trombettando (trumpeting)"],
       "c": 0
     },
     {
-      "q": "Which of these fashion brands is Italian?",
-      "a": ["H&M", "Gucci", "Zara", "Lacoste"],
-      "c": 1
-    },
-    {
-      "q": "How do you say God jul in Italian?",
-      "a": ["Buon anno", "Buona Pasqua", "Buon compleanno", "Buon Natale"],
+      "q": "In which Italian region is Amarone della Valpolicella produced?",
+      "a": ["Tuscany", "Piedmont", "Sicily", "Veneto"],
       "c": 3
     },
     {
-      "q": "What is the main grape variety used to produce Chianti Classico?",
-      "a": ["Nebbiolo", "Merlot", "Sangiovese", "Pinot Noir"],
+      "q": "Complete the Italian joke: What does one traffic light say to another traffic light?",
+      "a": ["Don't look at me, I'm changing!", "You're always red with embarrassment!", "See you at the next intersection!", "Will you give me the green light to marry you?"],
+      "c": 0
+    },
+    {
+      "q": "Which Italian music group released Sarà perché ti amo in 1981?",
+      "a": ["Pooh", "Ricchi e Poveri", "Matia Bazar", "Nomadi"],
+      "c": 1
+    },
+    {
+      "q": "Which traditional Italian game is played during Christmas and New Year using 90 numbers?",
+      "a": ["Briscola", "Mercante in fiera", "Sette e mezzo", "Tombola"],
+      "c": 3
+    },
+    {
+      "q": "How does the Italian proverb Chi dorme... (He who sleeps...) continue?",
+      "a": ["Doesn't pay the bill", "Lives for a hundred years", "Catches no fish", "Never finds a wife"],
       "c": 2
     },
     {
-      "q": "If Massimiliano Pepe could choose, what would he drink first thing in the morning?",
-      "a": ["Espresso", "Cappuccino", "Orange juice", "Negroni"],
-      "c": 3
+      "q": "Which grape variety is used to produce Barolo?",
+      "a": ["Nebbiolo", "Sangiovese", "Primitivo", "Montepulciano"],
+      "c": 0
     },
     {
-      "q": "Which Italian group sings Sarà perché ti amo?",
-      "a": ["Matia Bazar", "Ricchi e Poveri", "Måneskin", "Pooh"],
+      "q": "What does number 90 represent in the Neapolitan tradition known as La Smorfia?",
+      "a": ["Marriage", "Fear", "Luck", "Mother-in-law"],
       "c": 1
     },
     {
-      "q": "Which animal appears in the Lamborghini logo?",
-      "a": ["Horse", "Lion", "Bull", "Eagle"],
+      "q": "Which Italian region has a fountain inaugurated in 2016 that dispenses wine instead of water?",
+      "a": ["Lombardy", "Puglia", "Sardinia", "Abruzzo"],
+      "c": 3
+    },
+    {
+      "q": "Complete the Italian tongue twister: Apelle, figlio di Apollo, fece una palla...",
+      "a": ["Di pelle di pollo (made of chicken skin)", "Di lana di pecora (made of sheep's wool)", "Di piume di gallo (made of rooster feathers)", "Di pasta di grano (made of wheat dough)"],
+      "c": 0
+    },
+    {
+      "q": "Which Italian actor plays the comic character Ugo Fantozzi?",
+      "a": ["Roberto Benigni", "Carlo Verdone", "Paolo Villaggio", "Massimo Troisi"],
       "c": 2
     },
     {
-      "q": "In which Italian city did Pandoro originate?",
-      "a": ["Verona", "Rome", "Naples", "Florence"],
-      "c": 0
-    },
-    {
-      "q": "Which figure in Italian tradition brings sweets to children on January 6?",
-      "a": ["Pinocchio", "La Befana", "Arlecchino", "Pulcinella"],
+      "q": "Which Italian wine takes its name from a grape variety also known as Uva di Troia?",
+      "a": ["Nero d'Avola", "Nero di Troia", "Aglianico", "Negroamaro"],
       "c": 1
     },
     {
-      "q": "Which of these ingredients is typical of Quattro Formaggi pizza?",
-      "a": ["Pineapple", "Tuna", "Salami", "Gorgonzola"],
+      "q": "According to an Italian proverb, what happens when a cat is in too much of a hurry?",
+      "a": ["It loses its tail", "It falls off the roof", "It catches no mice", "It gives birth to blind kittens"],
       "c": 3
     },
     {
-      "q": "Which Italian singer sings Gloria?",
-      "a": ["Umberto Tozzi", "Andrea Bocelli", "Zucchero", "Eros Ramazzotti"],
-      "c": 0
-    },
-    {
-      "q": "For at least how many months must Brunello di Montalcino age in oak barrels?",
-      "a": ["6 months", "12 months", "18 months", "24 months"],
-      "c": 3
-    },
-    {
-      "q": "Which Italian singer sings Maledetta primavera?",
-      "a": ["Mina", "Loretta Goggi", "Raffaella Carrà", "Laura Pausini"],
+      "q": "In which year was the first Sanremo Music Festival held?",
+      "a": ["1946", "1951", "1960", "1965"],
       "c": 1
     },
     {
-      "q": "What was the name of the woman loved and celebrated by Dante Alighieri in his works?",
-      "a": ["Laura", "Giulietta", "Francesca", "Beatrice"],
-      "c": 3
-    },
-    {
-      "q": "Which of these Italian brands is famous for coffee?",
-      "a": ["Lavazza", "Barilla", "Pirelli", "Benetton"],
+      "q": "In which Italian town is the traditional Fiera del Bue Grasso di Carrù cattle fair held?",
+      "a": ["Carrù", "Parma", "Bologna", "Modena"],
       "c": 0
     },
     {
-      "q": "Which Italian singer sings A far l'amore comincia tu?",
-      "a": ["Mina", "Patty Pravo", "Raffaella Carrà", "Gianna Nannini"],
+      "q": "Which method is used to produce Franciacorta?",
+      "a": ["Solera method", "Charmat method", "Traditional method", "Ripasso method"],
       "c": 2
     },
     {
-      "q": "Which method is mainly used to produce sparkling Prosecco?",
-      "a": ["Traditional method", "Martinotti-Charmat method", "Solera method", "Appassimento method"],
-      "c": 1
-    },
-    {
-      "q": "Which Italian singer sings Azzurro, released in 1968?",
-      "a": ["Toto Cutugno", "Gianni Morandi", "Al Bano", "Adriano Celentano"],
+      "q": "Which Italian singer released Prisencolinensinainciusol in 1972, a song with invented words that sound like English?",
+      "a": ["Lucio Dalla", "Toto Cutugno", "Gianni Morandi", "Adriano Celentano"],
       "c": 3
     },
     {
-      "q": "What do Italians traditionally eat at New Year as a symbol of wealth and good luck?",
-      "a": ["Lentils", "Olives", "Chestnuts", "Pistachios"],
-      "c": 0
+      "q": "An Italian walks one kilometre before midnight on New Year's Eve and one kilometre after. How many kilometres has the person walked?",
+      "a": ["One, because the year has changed", "Two", "Three", "It depends on how much Prosecco they have drunk"],
+      "c": 1
     }
   ]
 }
